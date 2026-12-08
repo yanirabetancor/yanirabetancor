@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hola, soy Yanira Betancor 👋
+💻 Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)
 
-<!--
-**yanirabetancor/yanirabetancor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📚 Trabajo con plataformas Moodle y desarrollo herramientas para la gestión y automatización.
 
-Here are some ideas to get you started:
+🚀 Actualmente ampliando mis conocimientos en desarrollo web, bases de datos y automatización de procesos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tecnologías y herramientas
+
+<p align="left">   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,java,php,mysql" /> </p>
+
+Plataformas y herramientas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=moodle,git,github,vscode" />
+</p>
+
+Otras herramientas
+
+<img src="https://raw.githubusercontent.com/LibreOffice/help/02faeab6e7b014ca97a8c452e829af4522dadfc8/source/media/navigation/libo-calc.svg"
+     width="15"
+     alt="LibreOffice Calc"> Excel: nivel avanzado. Desarrollo de herramientas de gestión, automatización mediante macros, fórmulas complejas, tablas estructuradas, cálculos y gráficos.
